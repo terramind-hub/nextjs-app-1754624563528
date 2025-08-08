@@ -1,0 +1,31 @@
+[
+  {
+    "id": "1",
+    "name": "Full Body Beginner",
+    "description": "A complete full-body workout perfect for beginners",
+    "category": "strength",
+    "difficulty": "beginner",
+    "estimatedDuration": 45,
+    "exercises": [
+      {
+        "exerciseId": "1",
+        "sets": 3,
+        "reps": 10,
+        "weight": 0,
+        "restTime": 60,
+        "notes": "Focus on form over speed"
+      },
+      {
+        "exerciseId": "2",
+        "sets": 3,
+        "reps": 15,
+        "weight": 0,
+        "restTime": 60,
+        "notes": "Go as low as comfortable"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  }
+]
